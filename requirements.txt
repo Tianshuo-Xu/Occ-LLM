@@ -1,0 +1,31 @@
+torch>=1.9.0
+torchvision>=0.10.0
+mmengine>=0.7.0
+mmcv-full>=1.6.0
+numpy>=1.19.0
+scipy>=1.5.0
+scikit-image>=0.17.0
+pyquaternion>=0.9.5
+opencv-python>=4.5.0
+pyyaml>=5.1
+tqdm>=4.50.0
+tensorboard>=2.4.0
+einops>=0.4.0
+timm>=0.6.0
+pytest>=6.0.0
+black>=22.0.0
+flake8>=4.0.0
+isort>=5.0.0
+
+# Optional dependencies
+# For image VAE support:
+# diffusers>=0.10.0
+# transformers>=4.20.0
+# Pillow>=9.0.0
+
+# For visualization:
+# matplotlib>=3.3.0
+# wandb>=0.12.0
+
+# For dataset handling:
+# nuscenes-devkit>=1.1.0
